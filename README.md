@@ -2,7 +2,8 @@
 Toggler is a lightweight macOS menu-bar utility for controlling Google Chrome’s vertical-tabs sidebar. Show or hide the sidebar instantly using the menu-bar icon or a global keyboard shortcut—without relying on a larger launcher application.
 
 ## Preview
-Add your Toggler preview image or video here.
+https://github.com/user-attachments/assets/a74d68fc-c930-4748-88c4-1c6eaddb473d
+
 
 ## How it works
 1. Open Google Chrome with vertical tabs enabled.
