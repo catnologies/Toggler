@@ -4,6 +4,8 @@ Toggler is a lightweight macOS menu-bar utility for controlling Google Chrome’
 ## Preview
 https://github.com/user-attachments/assets/a74d68fc-c930-4748-88c4-1c6eaddb473d
 
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/e266cd26-daef-47ca-8a3b-4afabab13eff" />
+
 
 ## How it works
 1. Open Google Chrome with vertical tabs enabled.
@@ -48,7 +50,7 @@ Toggler keeps those actions close at hand while remaining small, native and focu
 
 **Toggler**
 
-Toggler is available from this GitHub repository. [Download](https://github.com/catnologies/Toggler/edit/main/README.md#how-it-works) the latest version from the Releases section.
+Toggler is available from this GitHub repository. [Download](https://github.com/catnologies/Toggler/releases/tag/v1.0.0) the latest version from the Releases section.
 
      
 **Toggler Pro**
